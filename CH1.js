@@ -2,7 +2,19 @@ alert("Hello World");
 
 console.log("Hello World");
 
-var a = prompt("Enter your Number :")
-console.log("Your Number is :", +a)
+var a3 = prompt("Enter your Number :")
+console.log("Your Number is :", +a3)
 
 document.title = "Aniket"
+
+var a1 = 45
+var b1 = 23
+console.log("result of a and b=", a1 + b1)
+
+let x = "Aniket"
+let y = 22
+let z = null
+let a = true
+let b = BigInt("567")
+let d = undefined
+console.log(x, y, z, a, b, d)
