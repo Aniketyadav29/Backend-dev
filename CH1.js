@@ -18,3 +18,9 @@ let a = true
 let b = BigInt("567")
 let d = undefined
 console.log(x, y, z, a, b, d)
+let o = {
+    "name": "Aniket Yadav",
+    "jobcode": 23423,
+    "ishandsome": true
+}
+console.log(o)
