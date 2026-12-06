@@ -32,3 +32,22 @@ else if (age1 + grace == 18) {
 else {
     console.log("You can't drive.")
 }
+
+
+let a = 6
+let b = 8
+
+let c = (a > b) ? (a - b) : (b - a)
+console.log(c)
+
+
+
+// It translate :
+if (a > b) {
+    console.log(a - b)
+}
+else {
+    console.log((b - a))
+}
+
+
