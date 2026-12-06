@@ -83,6 +83,12 @@ for (let fruit of fruits) {
     console.log(fruit)
 }
 
+// Example No.2:
+
+for (const c of "Aniket") {
+    console.log(c)
+}
+
 // While loop:
 
 let j = 1
@@ -91,6 +97,27 @@ while (j < 101) {
     j++
 }
 
+
+// do while Loop:
+
+let p = 1;
+
+do {
+    console.log(p);
+    p++;
+}
+while (p <= 5);
+
+
+// Example No.2:
+
+let e = 12
+
+do {
+    console.log(e)
+    e = e + 2
+}
+while (e <= 101)
 
 
 
