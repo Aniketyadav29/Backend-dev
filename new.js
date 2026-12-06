@@ -14,4 +14,21 @@ else {
     console.log("You can't drive.")
 }
 
+// Example 2:
 
+// else if (ladder) Condition:
+
+let age1 = 17
+let grace = 1
+console.log()
+if (age1 + grace > 18) {
+
+    console.log("You can drive .")
+}
+else if (age1 + grace == 18) {
+    console.log("Are you kidding .")
+}
+
+else {
+    console.log("You can't drive.")
+}
