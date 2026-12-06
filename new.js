@@ -83,6 +83,15 @@ for (let fruit of fruits) {
     console.log(fruit)
 }
 
+// While loop:
+
+let j = 1
+while (j < 101) {
+    console.log(j)
+    j++
+}
+
+
 
 
 
