@@ -33,6 +33,8 @@ else {
     console.log("You can't drive.")
 }
 
+// Ternory operator :
+
 
 let a = 6
 let b = 8
@@ -43,11 +45,44 @@ console.log(c)
 
 
 // It translate :
-if (a > b) {
-    console.log(a - b)
+// if (a > b) {
+//     console.log(a - b)
+// }
+// else {
+//     console.log((b - a))
+// }
+
+
+console.log("I am tutorial on Loops.")
+
+// For Loop:
+
+for (i = 1; i <= 100; i++) {
+    console.log(i)
 }
-else {
-    console.log((b - a))
+
+// For in Loop:
+
+let student = {
+    Name: "Aniket",
+    Age: 22,
+    Cgpa: 9.1
+
 }
+
+for (let key in student) {
+    console.log(key, student[key])
+}
+
+
+// For of Loop :
+
+let fruits = ["Apple", "Banana", "Mango", "Litchi"]
+
+for (let fruit of fruits) {
+    console.log(fruit)
+}
+
+
 
 
