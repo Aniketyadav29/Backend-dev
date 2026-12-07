@@ -50,8 +50,10 @@ if (random == 1) {
 }
 
 // Generate Business Name
-console.log("Your Business Name is: " +
-    adjective + " " + shopName + " " + anotherWord);
+// console.log("Your Business Name is: " +
+//     adjective + " " + shopName + " " + anotherWord);
+
+console.log(`Your Business Name  is ${adjective} ${shopName} ${anotherWord} `)
 
 
 
