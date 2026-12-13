@@ -26,30 +26,39 @@
 // console.log(o)
 
 
-let random = Math.random();
+// let random = Math.random();
 
-let a = Number(prompt("Enter first number"));
-let b = Number(prompt("Enter second number"));
+// let a = Number(prompt("Enter first number"));
+// let b = Number(prompt("Enter second number"));
 
-let op = prompt("Enter operator (+, -, *, /)");
+// let op = prompt("Enter operator (+, -, *, /)");
 
-let result;
+// let result;
 
-if (random < 0.1) {
-    if (op == "+") result = a - b;
-    else if (op == "*") result = a + b;
-    else if (op == "-") result = a / b;
-    else if (op == "/") result = a * b;
+// if (random < 0.1) {
+//     if (op == "+") result = a - b;
+//     else if (op == "*") result = a + b;
+//     else if (op == "-") result = a / b;
+//     else if (op == "/") result = a * b;
+// }
+// else {
+//     if (op == "+") result = a + b;
+//     else if (op == "*") result = a * b;
+//     else if (op == "-") result = a - b;
+//     else if (op == "/") result = a / b;
+// }
+
+// console.log("Result:", result);
+
+// let arr = [1, 2, 3, 4, 5, 6]
+// console.log(arr)
+// arr.push("Harry")
+
+let num = prompt("Enter your Number : ")
+let factorial = 1
+
+for (let i = 1; i <= num; i++) {
+    factorial = factorial * i
 }
-else {
-    if (op == "+") result = a + b;
-    else if (op == "*") result = a * b;
-    else if (op == "-") result = a - b;
-    else if (op == "/") result = a / b;
-}
+console.log("the factorial of num is : ", factorial)
 
-console.log("Result:", result);
-
-let arr = [1, 2, 3, 4, 5, 6]
-console.log(arr)
-arr.push("Harry")

@@ -72,3 +72,12 @@ const red = ((a, b) => {
 console.log(arr8.reduce(red))
 
 
+//  write a program to print the factorial of a number .
+
+let num = prompt("Enter your Number : ")
+let factorial = 1
+
+for (let i = 1; i <= num; i++) {
+    factorial = factorial * i
+}
+console.log("the factorial of num is : ", factorial)
