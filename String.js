@@ -36,4 +36,3 @@ let friend = "Anupam"
 
 console.log(`my name is ${real_name} and my friend name is ${friend}`)
 
-
